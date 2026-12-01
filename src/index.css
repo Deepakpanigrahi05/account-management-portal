@@ -1,0 +1,115 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: #f4f6fa;
+  color: #1f2937;
+}
+
+.container { max-width: 960px; margin: 32px auto; padding: 0 16px; }
+.center { display: flex; justify-content: center; margin-top: 80px; }
+.muted { color: #6b7280; }
+.small { font-size: 0.85rem; }
+.error { color: #b91c1c; background: #fee2e2; padding: 8px 12px; border-radius: 6px; }
+
+/* Navbar */
+.navbar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 24px; background: #fff; border-bottom: 1px solid #e5e7eb;
+}
+.brand { font-weight: 700; font-size: 1.1rem; }
+.navbar nav { display: flex; align-items: center; gap: 16px; }
+.navbar a { color: #374151; text-decoration: none; }
+.navbar a.active { color: #2563eb; font-weight: 600; }
+
+/* Cards */
+.card {
+  background: #fff; border-radius: 12px; padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+.login-card { max-width: 400px; margin: 60px auto; text-align: center; }
+.login-card h1 { margin-bottom: 4px; }
+
+/* Buttons */
+.btn {
+  display: block; width: 100%; padding: 12px; margin: 12px 0;
+  border: none; border-radius: 8px; font-size: 1rem; font-weight: 600;
+  color: #fff; text-decoration: none; cursor: pointer; text-align: center;
+}
+.btn-google { background: #db4437; }
+.btn:hover { opacity: 0.9; }
+.btn-outline {
+  display: inline-block; width: auto; margin: 0; padding: 6px 14px;
+  background: transparent; color: #374151; border: 1px solid #d1d5db; font-size: 0.9rem;
+}
+
+/* Profile */
+.profile-header { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+.profile-header h2 { margin: 0; }
+.profile-header p { margin: 4px 0 0; }
+.avatar { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; }
+.avatar-placeholder {
+  display: flex; align-items: center; justify-content: center;
+  background: #2563eb; color: #fff; font-size: 1.8rem; font-weight: 700;
+}
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #f0f0f0; }
+.details th { width: 160px; color: #6b7280; font-weight: 500; }
+.users-table th { color: #6b7280; font-weight: 500; font-size: 0.85rem; text-transform: uppercase; }
+
+/* Provider badges */
+.badge { padding: 2px 10px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; }
+.badge-google { background: #fde8e6; color: #b3261e; }
+
+/* Email + password forms */
+.form { display: flex; flex-direction: column; gap: 14px; text-align: left; margin-top: 16px; }
+.form label { display: flex; flex-direction: column; gap: 6px; font-size: 0.9rem; font-weight: 500; }
+.form input {
+  padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 1rem;
+}
+.form input:focus { outline: 2px solid #93c5fd; border-color: #2563eb; }
+.btn-primary { background: #2563eb; }
+.btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.divider { display: flex; align-items: center; gap: 12px; margin: 20px 0 8px; color: #9ca3af; }
+.divider::before, .divider::after { content: ''; flex: 1; height: 1px; background: #e5e7eb; }
+
+.badge-local { background: #dbeafe; color: #1d4ed8; }
+
+/* Users page: remove button */
+.actions { text-align: right; white-space: nowrap; }
+.btn-remove {
+  padding: 4px 12px; border: 1px solid #fca5a5; border-radius: 6px;
+  background: #fff; color: #b91c1c; font-size: 0.85rem; font-weight: 600; cursor: pointer;
+}
+.btn-remove:hover { background: #fee2e2; }
+.btn-remove:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* Role badges */
+.role-badges { display: inline-flex; gap: 6px; flex-wrap: wrap; }
+.badge-role { background: #ecfdf5; color: #047857; letter-spacing: 0.03em; }
+.badge-role-admin { background: #fef3c7; color: #b45309; }
+
+/* Google button (rendered by Google) */
+.google-button { display: flex; justify-content: center; margin: 12px 0; min-height: 44px; }
+
+/* Users page: invite form and role button */
+.invite { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0 4px; }
+.invite input { flex: 1 1 240px; padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 1rem; }
+.invite .btn { width: auto; margin: 0; padding: 10px 16px; }
+.btn-role {
+  padding: 4px 12px; margin-right: 6px; border: 1px solid #93c5fd; border-radius: 6px;
+  background: #fff; color: #1d4ed8; font-size: 0.85rem; font-weight: 600; cursor: pointer;
+}
+.btn-role:hover { background: #eff6ff; }
+.btn-role:disabled { opacity: 0.6; cursor: not-allowed; }
+.badge-invited { background: #f3e8ff; color: #7e22ce; }
+
+/* Profile page: set / change password */
+.password-form { max-width: 420px; margin-top: 28px; padding-top: 20px; border-top: 1px solid #e5e7eb; }
+.password-form h3 { margin: 0; }
+.password-form .small { margin: 0; }
+.success { color: #047857; background: #ecfdf5; padding: 8px 12px; border-radius: 6px; }
